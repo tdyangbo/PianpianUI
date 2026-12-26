@@ -4,17 +4,11 @@
 
 ## 安装
 
-### 从 GitHub 在线安装
-
-使用 DSH 命令直接安装：
-
-```sh
-dsh plugin --profile web add git+https://github.com/tdyangbo/PianpianUI.git
-```
+以下两种安装方式任选一种。
 
 ### 下载后从本地安装
 
-如果在线安装速度较慢或连接超时，可以下载 [PianpianUI ZIP 压缩包](https://github.com/tdyangbo/PianpianUI/archive/refs/heads/main.zip)，解压后用实际目录的绝对路径安装。
+下载 [PianpianUI ZIP 压缩包](https://github.com/tdyangbo/PianpianUI/archive/refs/heads/main.zip)，解压后用实际目录的绝对路径安装。
 
 ```sh
 dsh plugin --profile web add "file:E:\software\PianpianUI-main"
@@ -22,7 +16,13 @@ dsh plugin --profile web add "file:E:\software\PianpianUI-main"
 
 请将示例路径替换为实际解压路径。该目录中应当可以直接看到 `package.json`、`lib` 和 `assets`，不要使用下载目录或它的上一级目录。
 
-启动 DSH Web UI：
+### 从 GitHub 在线安装
+
+```sh
+dsh plugin --profile web add git+https://github.com/tdyangbo/PianpianUI.git
+```
+
+### 启动 DSH Web UI
 
 ```sh
 dsh web
@@ -32,7 +32,11 @@ dsh web
 
 ## 效果预览
 
-![PianpianUI 效果预览](demo.png)
+![PianpianUI 背景预览 1](demo1.png)
+
+![PianpianUI 背景预览 2](demo2.png)
+
+![PianpianUI 背景预览 3](demo3.png)
 
 ## 安装后的效果
 
