@@ -1,6 +1,6 @@
 # PianpianUI
 
-`PianpianUI` 是一个 DeepSeek Harness Web UI 插件。安装后，它会改变聊天主页面样式，使用《哀鸿：城破十日记》中的角色林翩翩作为半透明背景，并保留正常聊天界面的可读性。
+`PianpianUI` 是一个 DeepSeek Harness Web UI 插件，提供三张可随时切换的全屏背景，支持调节背景透明度和深度。
 
 ## 安装
 
@@ -14,7 +14,7 @@ dsh plugin --profile web add git+https://github.com/tdyangbo/PianpianUI.git
 
 ### 下载后从本地安装
 
-如果在线安装速度较慢或连接超时，可以下载 [PianpianUI ZIP 压缩包]，解压到本地，然后使用解压目录的绝对路径安装，例如：
+如果在线安装速度较慢或连接超时，可以下载 [PianpianUI ZIP 压缩包](https://github.com/tdyangbo/PianpianUI/archive/refs/heads/main.zip)，解压后用实际目录的绝对路径安装。
 
 ```sh
 dsh plugin --profile web add "file:E:\software\PianpianUI-main"
@@ -36,20 +36,20 @@ dsh web
 
 ## 安装后的效果
 
-- 聊天主页面会显示林翩翩半透明背景。
+- 聊天主页面默认显示《哀鸿：城破十日记》中的林翩翩背景。
 - 侧边栏、输入框、按钮和聊天内容仍保持清晰可读。
 - 页面右下角会出现一个 `UI` 调节按钮。
 - 打开设置弹窗等非聊天页面时，调节按钮会自动隐藏。
 
-## 调节背景效果
+## 切换和调节背景
 
-在聊天页面点击右下角 `UI` 按钮，可以打开调节面板。
+点击聊天页面右下角的 `UI`，在 `Background` 下选择 `Pianpian`、`Sulianyan` 或 `Pianhui`。背景立即切换，当前透明度和深度保持不变。
 
 - `Opacity`：调节图片透明度。向右拖动，图片更明显；向左拖动，图片更淡。
 - `Depth`：调节背景深度。向右拖动，背景更深、更有层次；向左拖动，界面更亮、更柔和。
-- `Reset`：恢复默认显示效果。
+- 点击 `Reset` 可恢复默认背景 `Pianpian`，并将 `Opacity` 和 `Depth` 分别重置为 48% 和 52%。
 
-调节结果会保存在当前浏览器中，刷新页面后仍会保留。
+背景选择和滑块设置会自动保存在当前浏览器中，刷新页面后仍会保留。
 
 ## 更新插件
 
